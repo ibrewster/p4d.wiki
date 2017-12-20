@@ -1,7 +1,7 @@
 Up and Running on Ubuntu 16.04:
 
 ```
-sudo apt-get install python-pip
+sudo apt-get install python-pip libffi-dev
 sudo pip install setuptools
 git clone https://github.com/ibrewster/p4d.git
 cd p4d
