@@ -9,7 +9,8 @@ sudo python ./setup.py install
 python
 >>> import p4d
 >>> db = p4d.connect(user="username", password="p@assw0rd", host="10.70.0.2")
->>> cursor = db.execute("SELECT * FROM Appt")
+>>> cursor = db.cursor()
+>>> cursor.execute("SELECT * FROM Appt")
 >>> data = cursor.fetchall()
 >>> print(data)
 ```
