@@ -10,4 +10,5 @@ python
 >>> db = p4d.connect(user="username", password="p@assw0rd", host="10.70.0.2")
 >>> cursor = db.execute("SELECT * FROM Appt")
 >>> data = cursor.fetchall()
->>> print(data)```
+>>> print(data)
+```
